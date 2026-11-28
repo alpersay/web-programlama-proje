@@ -31,37 +31,19 @@ nav a{
 }
 
 nav a:hover{
-    color:purple;
+    color:wheat;
 }
 
 .site-name{
-    font-size:32px;
+    font-size: 28px;
     text-align: left;
     color:white;
     text-decoration: none;
     text-align: right;
     justify-content: flex-start;   
+    text-shadow: 3px 3px 3px #a6a8a8;
 }
 
-@media screen and (max-width:600px){
-    .site-name{
-       text-align:center;
-       display: block;
-    }
-    header{
-        display:block;
-    }
-    nav{
-       display: block;
-       padding:0px;
-    }
-    nav a{
-        display:block;
-        justify-content: none;
-        text-align: center;
-        font-size:20px;
-    }
-}
 
 #top-button{
     font-size:32px;
@@ -171,4 +153,69 @@ nav a:hover{
 
 :root{
     --primary-blue:#0d78f2;
+    --primary-yellow:#eaaf48;
+}
+
+.large-icon{
+    font-size:64px;
+    text-align: center;
+}
+
+.features-container{
+    gap: 55px;
+}
+
+.features-container .large-icon{
+    width: 100%;
+}
+
+.features-container div{
+    padding:20px;
+    min-width: 200px;
+    max-width:200px;
+    text-align: center;
+}
+
+.btn-yellow-outline{
+    color:var(--primary-yellow);;
+    border: 1px solid var(--primary-yellow);
+    padding:10px;
+    transition: 0.3s;
+    border-radius: 2px;
+    text-decoration: none;
+}
+
+
+.btn-yellow-outline:hover{
+    color:white;
+    background: var(--primary-yellow);
+}
+
+
+@media screen and (max-width:600px){
+    .site-name{
+       text-align:center;
+       display: block;
+    }
+    header{
+        display:block;
+    }
+    nav{
+       display: block;
+       padding:0px;
+    }
+    nav a{
+        display:block;
+        justify-content: none;
+        text-align: center;
+        font-size:20px;
+    }
+    .features-container{
+        display: grid;
+    }
+}
+@media screen and (min-width:600px) and (max-width:900px){
+    .features-container{
+        gap:10px;
+    }
 }
