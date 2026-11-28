@@ -213,6 +213,10 @@ nav a:hover{
     .features-container{
         display: grid;
     }
+    .apps-container{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
 @media screen and (min-width:600px) and (max-width:900px){
     .features-container{
